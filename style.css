@@ -1,0 +1,12 @@
+
+  nav {
+    display: flex;
+    gap: 20px; 
+  }
+
+body {
+    font-family: 'Roboto', sans-serif;
+  }
+  .title{
+    color:blue
+  }
